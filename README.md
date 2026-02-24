@@ -10,19 +10,19 @@ A comprehensive AI-powered legal assistant platform that simplifies contracts, p
 
 - **📄 Document Summarization & Risk Detection**  
   AI-powered summaries, risk analysis, Q&A, and visual insights for any legal document
-  🔗 https://github.com/Yashwatts/Legal-Summarization
+  🔗 https://github.com/ridhibhatia17/Legal-Summarization
 
 - **📁 Documentation Pathway**  
   Step-by-step guidance on required documents for any legal case or process
-  🔗 https://github.com/Yashwatts/documentation-pathway
+  🔗 https://github.com/ridhibhatia17/documentation-pathway
 
 - **⚖️ Law & Contract Guidance**  
   Expert advice on contract fulfillment issues plus insights from similar cases
-  🔗 https://github.com/Yashwatts/law-guidance-app
+  🔗 https://github.com/ridhibhatia17/law-guidance-app
 
 - **🔄 Document & Policy Comparison**  
   Compare old vs new documents, laws, and policies with AI-powered analysis
-  🔗 https://github.com/Yashwatts/legal-document-comparison
+  🔗 https://github.com/ridhibhatia17/legal-document-comparison
 
 ## 🚀 Live Demo
 
