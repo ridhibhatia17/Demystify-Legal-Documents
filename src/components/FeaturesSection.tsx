@@ -9,7 +9,7 @@ const FeaturesSection = () => {
       description: "AI summaries, risk detection, Q&A, and visuals to understand any document instantly.",
       gradient: "bg-gradient-to-br from-electric-blue/20 to-cyber-purple/20",
       delay: 0,
-      url:"https://legallm.netlify.app",
+      url: "https://phenomenal-selkie-367289.netlify.app/",
     },
     {
       icon: FolderOpen,
@@ -17,7 +17,7 @@ const FeaturesSection = () => {
       description: "Step-by-step guidance on required documents for any legal case or process.",
       gradient: "bg-gradient-to-br from-neon-green/20 to-electric-blue/20",
       delay: 100,
-        url: "https://legal-documents.onrender.com",
+      url: "https://documentation-pathway.onrender.com/",
     },
     {
       icon: Scale,
@@ -25,7 +25,7 @@ const FeaturesSection = () => {
       description: "What to do if contracts aren't fulfilled plus insights from similar cases.",
       gradient: "bg-gradient-to-br from-cyber-purple/20 to-neural-orange/20",
       delay: 200,
-      url :"https://law-guidance-app-frontend.vercel.app",
+      url: "https://law-guidance-app.vercel.app",
     },
     {
       icon: RefreshCw,
